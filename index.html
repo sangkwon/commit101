@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Commit101 Labs</title>
-  <meta name="description" content="Commit101 Labs — 준비 중입니다.">
+  <meta name="description" content="Commit101 Labs — Coming soon.">
   <meta property="og:title" content="Commit101 Labs">
-  <meta property="og:description" content="준비 중입니다.">
+  <meta property="og:description" content="Coming soon.">
   <meta property="og:url" content="https://commit101.com">
   <link rel="canonical" href="https://commit101.com/">
   <style>
@@ -30,6 +30,9 @@
     }
     h1 span { color: var(--accent); }
     p { margin: 12px 0 0; color: var(--muted); }
+    .contact { margin-top: 24px; font-size: 0.95rem; }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
     footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
     a { color: inherit; }
   </style>
@@ -37,9 +40,24 @@
 <body>
   <main>
     <h1>Commit<span>101</span> Labs</h1>
-    <p>준비 중입니다.</p>
+    <p id="msg">Coming soon.</p>
+    <p class="contact"><a href="mailto:support@commit101.com">support@commit101.com</a></p>
     <footer>&copy; <span id="y">2026</span> Commit101 Labs</footer>
   </main>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    (function () {
+      var msgs = { en: 'Coming soon.', ko: '준비 중입니다.', ja: '準備中です。' };
+      var langs = navigator.languages || [navigator.language || 'en'];
+      for (var i = 0; i < langs.length; i++) {
+        var l = String(langs[i]).toLowerCase().slice(0, 2);
+        if (msgs[l]) {
+          document.getElementById('msg').textContent = msgs[l];
+          document.documentElement.lang = l;
+          return;
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
