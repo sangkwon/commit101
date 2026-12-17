@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>commit101</title>
+  <meta name="description" content="commit101 — 준비 중입니다.">
+  <meta property="og:title" content="commit101">
+  <meta property="og:description" content="준비 중입니다.">
+  <meta property="og:url" content="https://commit101.com">
+  <link rel="canonical" href="https://commit101.com/">
+  <style>
+    :root { --bg:#fafaf9; --fg:#1c1917; --muted:#78716c; --accent:#2563eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#141414; --fg:#e7e5e4; --muted:#a8a29e; --accent:#60a5fa; }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; display: grid; place-items: center;
+      background: var(--bg); color: var(--fg);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+        "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+      line-height: 1.7; word-break: keep-all;
+    }
+    main { max-width: 560px; padding: 48px 24px; text-align: center; }
+    h1 {
+      margin: 0; font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    h1 span { color: var(--accent); }
+    p { margin: 12px 0 0; color: var(--muted); }
+    footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>commit<span>101</span></h1>
+    <p>준비 중입니다.</p>
+    <footer>&copy; <span id="y">2026</span> <a href="https://sangkwon.github.io">Sangkwon Kim</a></footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
